@@ -1,0 +1,23 @@
+[package]
+name = "custom-4_state-rust-project"
+version = "0.1.0"
+edition = "2024"
+authors = ["Strale <strahinjastojanovic826@gmail.com>"]
+description = "Kratak opis tvog simulatora / projekta"
+license = "GPL-2.0-or-later" 
+repository = "https://github.com/Strale/custom-4_state-rust-project"
+readme = "README.md"
+
+[dependencies]
+eframe = "0.29"
+sysinfo = "0.30"
+egui_plot = "0.29"
+egui = "0.29"
+rodio = "0.19"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+meval = "0.2.0"
+rayon = "1.12.0"
+
+[profile.dev.package."*"]
+opt-level = 3
